@@ -1,3 +1,6 @@
 # Welcome to the Platformer-Shooter-2D wiki!
+Dette er et spil produceret af Fog&Friis A/S
 
-PLS go away we are not done yet
+![Image not found](https://cdn.discordapp.com/attachments/633716911628091396/882588289058615346/FogFriisAS.png)
+
+Udviklere: Thor Fog, Valdemar Friis, Emil Pedesen, Wiliam Clausen
