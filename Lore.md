@@ -24,7 +24,7 @@ SAM doesn't go to school, but they enjoy visiting their local highschool to see 
 
 Today SAM realized his new true potential.
 
-They now identifies as a small rounded square with a mounted canon.
+They now identify as a small rounded square with a mounted canon.
 
 Their true potential is to shoot bigger red squares, and they know exactly where there's a lot of  red squares. In the school...
 
