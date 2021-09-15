@@ -10,7 +10,7 @@ SAM is broke, and identifies as a rotten cucumber.
 
 They don't recognize the gender binary norms as being applicable in society.
 
-They just their monthly revolutionizing discovery of their true identity.
+They just had their monthly revolutionizing discovery of their true identity.
 
 Last month Manson identified as Joe Rogan's old guest microphone. The month before that they identified as everyone's left testicle.
 
