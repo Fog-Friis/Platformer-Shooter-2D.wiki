@@ -26,6 +26,6 @@ Today SAM realized his new true potential.
 
 They now identify as a small rounded square with a mounted canon.
 
-Their true potential is to shoot bigger red squares, and they know exactly where there's a lot of  red squares. In the school...
+Their true potential is to shoot bigger red squares, and they know exactly where there's a lot of  red squares. At the local school...
 
 Sam takes the m16 with all of the ammunition and runs to the school, to fulfill their new potential and let's just say is very good at handling squares from Minecraft.
