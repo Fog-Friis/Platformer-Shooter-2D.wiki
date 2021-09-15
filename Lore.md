@@ -1,3 +1,5 @@
+Here's a happy little story of how SAM discovers and fulfills their true potential.
+
 SAM is a very respectable person.
 
 They've never hurt anyone. Atleast not physically - or unconsensually.
