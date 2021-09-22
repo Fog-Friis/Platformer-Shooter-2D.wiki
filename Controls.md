@@ -1,6 +1,6 @@
 Move left to right with a and d
 
-Sprint with shift
+Toggle sprint on and off with shift
 
 Jump with spacebar
 
